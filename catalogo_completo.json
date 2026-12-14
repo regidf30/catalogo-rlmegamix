@@ -1,0 +1,825 @@
+{
+  "loja": {
+    "nome": "Catálogo Demonstrativo Premium",
+    "whatsapp": "61984667463",
+    "email": "contato.rlmegamix@gmail.com",
+    "cidade": "Brasília - DF",
+    "horario_funcionamento": "Segunda a domingo, 11h às 23h30",
+    "moeda": "BRL",
+    "cupons": [
+      {
+        "codigo": "PRIMEIRA10",
+        "tipo": "percentual",
+        "valor": 10,
+        "descricao": "10% de desconto no primeiro pedido"
+      }
+    ],
+    "zonas_entrega": [
+      {
+        "nome": "Retirada na loja",
+        "taxa": 0
+      },
+      {
+        "nome": "Ceilândia Centro",
+        "taxa": 5
+      },
+      {
+        "nome": "Ceilândia Norte",
+        "taxa": 6
+      },
+      {
+        "nome": "Ceilândia Sul",
+        "taxa": 6
+      },
+      {
+        "nome": "Setor O",
+        "taxa": 7
+      },
+      {
+        "nome": "Setor P Norte",
+        "taxa": 7
+      },
+      {
+        "nome": "Setor P Sul",
+        "taxa": 7
+      },
+      {
+        "nome": "Ceilândia – demais regiões",
+        "taxa": 9
+      }
+    ],
+    "area_entrega": "Ceilândia - DF"
+  },
+  "categorias": [
+    {
+      "id": "HAM",
+      "nome": "Hambúrgueres Artesanais"
+    },
+    {
+      "id": "POR",
+      "nome": "Porções"
+    },
+    {
+      "id": "PIZ",
+      "nome": "Pizzas"
+    },
+    {
+      "id": "ACA",
+      "nome": "Açaí"
+    },
+    {
+      "id": "BEB",
+      "nome": "Bebidas"
+    },
+    {
+      "id": "SOB",
+      "nome": "Sobremesas"
+    },
+    {
+      "id": "COM",
+      "nome": "Combos Premium"
+    }
+  ],
+  "complementos": [
+    {
+      "id": "CMP-PTO",
+      "nome": "Ponto da carne",
+      "tipo": "Obrigatório",
+      "quantidade_minima": 1,
+      "quantidade_maxima": 1,
+      "opcoes": [
+        {
+          "nome": "Mal passado",
+          "preco_adicional": 0
+        },
+        {
+          "nome": "Ao ponto",
+          "preco_adicional": 0
+        },
+        {
+          "nome": "Bem passado",
+          "preco_adicional": 0
+        }
+      ]
+    },
+    {
+      "id": "CMP-ADH",
+      "nome": "Adicionais do hambúrguer",
+      "tipo": "Opcional",
+      "quantidade_minima": 0,
+      "quantidade_maxima": 5,
+      "opcoes": [
+        {
+          "nome": "Bacon crocante",
+          "preco_adicional": 6
+        },
+        {
+          "nome": "Queijo cheddar extra",
+          "preco_adicional": 5
+        },
+        {
+          "nome": "Ovo",
+          "preco_adicional": 3
+        },
+        {
+          "nome": "Cebola caramelizada",
+          "preco_adicional": 4
+        },
+        {
+          "nome": "Blend extra 120 g",
+          "preco_adicional": 12
+        }
+      ]
+    },
+    {
+      "id": "CMP-BAT",
+      "nome": "Acompanhamento",
+      "tipo": "Obrigatório",
+      "quantidade_minima": 1,
+      "quantidade_maxima": 1,
+      "opcoes": [
+        {
+          "nome": "Batata rústica",
+          "preco_adicional": 0
+        },
+        {
+          "nome": "Onion rings",
+          "preco_adicional": 6
+        },
+        {
+          "nome": "Salada fresca",
+          "preco_adicional": 0
+        }
+      ]
+    },
+    {
+      "id": "CMP-MOL",
+      "nome": "Molhos extras",
+      "tipo": "Opcional",
+      "quantidade_minima": 0,
+      "quantidade_maxima": 3,
+      "opcoes": [
+        {
+          "nome": "Maionese da casa",
+          "preco_adicional": 3
+        },
+        {
+          "nome": "Barbecue defumado",
+          "preco_adicional": 3
+        },
+        {
+          "nome": "Cheddar cremoso",
+          "preco_adicional": 4
+        },
+        {
+          "nome": "Molho verde picante",
+          "preco_adicional": 3
+        }
+      ]
+    },
+    {
+      "id": "CMP-BOR",
+      "nome": "Borda recheada",
+      "tipo": "Opcional",
+      "quantidade_minima": 0,
+      "quantidade_maxima": 1,
+      "opcoes": [
+        {
+          "nome": "Catupiry",
+          "preco_adicional": 10
+        },
+        {
+          "nome": "Cheddar",
+          "preco_adicional": 10
+        },
+        {
+          "nome": "Chocolate",
+          "preco_adicional": 12
+        }
+      ]
+    },
+    {
+      "id": "CMP-ACO",
+      "nome": "Acompanhamentos do açaí",
+      "tipo": "Opcional",
+      "quantidade_minima": 0,
+      "quantidade_maxima": 4,
+      "opcoes": [
+        {
+          "nome": "Leite em pó",
+          "preco_adicional": 4
+        },
+        {
+          "nome": "Paçoca",
+          "preco_adicional": 3
+        },
+        {
+          "nome": "Morango",
+          "preco_adicional": 5
+        },
+        {
+          "nome": "Banana",
+          "preco_adicional": 3
+        },
+        {
+          "nome": "Creme de avelã",
+          "preco_adicional": 7
+        }
+      ]
+    },
+    {
+      "id": "CMP-CAL",
+      "nome": "Calda",
+      "tipo": "Obrigatório",
+      "quantidade_minima": 1,
+      "quantidade_maxima": 1,
+      "opcoes": [
+        {
+          "nome": "Leite condensado",
+          "preco_adicional": 0
+        },
+        {
+          "nome": "Mel",
+          "preco_adicional": 0
+        },
+        {
+          "nome": "Sem calda",
+          "preco_adicional": 0
+        }
+      ]
+    },
+    {
+      "id": "CMP-GEL",
+      "nome": "Gelo e limão",
+      "tipo": "Opcional",
+      "quantidade_minima": 0,
+      "quantidade_maxima": 1,
+      "opcoes": [
+        {
+          "nome": "Com gelo e limão",
+          "preco_adicional": 0
+        }
+      ]
+    },
+    {
+      "id": "CMP-SOB",
+      "nome": "Turbine a sobremesa",
+      "tipo": "Opcional",
+      "quantidade_minima": 0,
+      "quantidade_maxima": 2,
+      "opcoes": [
+        {
+          "nome": "Bola de sorvete",
+          "preco_adicional": 6
+        },
+        {
+          "nome": "Calda extra",
+          "preco_adicional": 3
+        },
+        {
+          "nome": "Chantilly",
+          "preco_adicional": 3
+        }
+      ]
+    },
+    {
+      "id": "CMP-BVC",
+      "nome": "Bebida do combo",
+      "tipo": "Obrigatório",
+      "quantidade_minima": 1,
+      "quantidade_maxima": 1,
+      "opcoes": [
+        {
+          "nome": "Refrigerante lata",
+          "preco_adicional": 0
+        },
+        {
+          "nome": "Suco natural",
+          "preco_adicional": 3
+        },
+        {
+          "nome": "Limonada suíça",
+          "preco_adicional": 5
+        }
+      ]
+    }
+  ],
+  "produtos": [
+    {
+      "id": "HAM-01",
+      "categoria": "Hambúrgueres Artesanais",
+      "nome": "Smash Brasília Clássico",
+      "descricao": "Dois smashs de 80 g com crosta dourada, queijo prato derretido, picles crocante e maionese da casa no pão brioche tostado.",
+      "preco": 38.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "smash burger double patty cheese",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, double smash burger patties with melted cheese, pickles and creamy sauce on a toasted brioche bun, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-PTO",
+        "CMP-ADH",
+        "CMP-BAT"
+      ],
+      "imagem": {
+        "arquivo": "HAM-01.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20double%20smash%20burger%20patties%20with%20melted%20cheese%2C%20pickles%20and%20creamy%20sauce%20on%20a%20toasted%20brioche%20bun%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "HAM-02",
+      "categoria": "Hambúrgueres Artesanais",
+      "nome": "Bacon Supremo",
+      "descricao": "Blend de 160 g suculento, fatias de bacon crocante, cheddar cremoso e cebola caramelizada no brioche selado na manteiga.",
+      "preco": 44.9,
+      "destaque": "Sim",
+      "estoque": "Disponível",
+      "termo_busca_foto": "bacon cheeseburger caramelized onion",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, juicy beef burger with crispy bacon, melted cheddar and caramelized onions on a buttered brioche bun, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-PTO",
+        "CMP-ADH",
+        "CMP-BAT"
+      ],
+      "imagem": {
+        "arquivo": "HAM-02.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20juicy%20beef%20burger%20with%20crispy%20bacon%2C%20melted%20cheddar%20and%20caramelized%20onions%20on%20a%20buttered%20brioche%20bun%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "HAM-03",
+      "categoria": "Hambúrgueres Artesanais",
+      "nome": "Brie & Cogumelos",
+      "descricao": "Blend de 160 g grelhado, brie derretido, cogumelos salteados na manteiga, tomate confit e rúcula fresca no brioche de gergelim, com maionese de ervas.",
+      "preco": 42.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "brie mushroom burger arugula",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, gourmet beef burger with melted brie, sauteed mushrooms, confit tomatoes and fresh arugula on a sesame bun, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-PTO",
+        "CMP-ADH",
+        "CMP-BAT"
+      ],
+      "imagem": {
+        "arquivo": "HAM-03.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20gourmet%20beef%20burger%20with%20melted%20brie%2C%20sauteed%20mushrooms%2C%20confit%20tomatoes%20and%20fresh%20arugula%20on%20a%20sesame%20bun%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "HAM-04",
+      "categoria": "Hambúrgueres Artesanais",
+      "nome": "Costela Defumada",
+      "descricao": "Costela desfiada por 12 horas, queijo provolone maçaricado, rúcula e molho de mostarda e mel no pão australiano.",
+      "preco": 52.9,
+      "destaque": "Sim",
+      "estoque": "Disponível",
+      "termo_busca_foto": "pulled beef rib burger",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, smoked pulled beef rib burger with torched provolone, arugula and sweet chili jam on a dark artisan bun, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-PTO",
+        "CMP-ADH",
+        "CMP-BAT"
+      ],
+      "imagem": {
+        "arquivo": "HAM-04.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20smoked%20pulled%20beef%20rib%20burger%20with%20torched%20provolone%2C%20arugula%20and%20sweet%20chili%20jam%20on%20a%20dark%20artisan%20bun%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "POR-01",
+      "categoria": "Porções",
+      "nome": "Batata Rústica Loaded",
+      "descricao": "Batata rústica dourada coberta de cheddar cremoso, bacon crocante e cebolinha fresca. Ótima para dividir.",
+      "preco": 39.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "loaded potato wedges cheddar bacon",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, rustic potato wedges covered in creamy cheddar sauce, crispy bacon bits and fresh chives, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-MOL"
+      ],
+      "imagem": {
+        "arquivo": "POR-01.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20rustic%20potato%20wedges%20covered%20in%20creamy%20cheddar%20sauce%2C%20crispy%20bacon%20bits%20and%20fresh%20chives%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "POR-02",
+      "categoria": "Porções",
+      "nome": "Onion Rings Crocantes",
+      "descricao": "Anéis de cebola empanados na farinha panko, sequinhos por fora e macios por dentro, com molho barbecue.",
+      "preco": 29.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "crispy onion rings panko",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, golden crispy panko onion rings piled on parchment paper with a small cup of barbecue sauce, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-MOL"
+      ],
+      "imagem": {
+        "arquivo": "POR-02.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20golden%20crispy%20panko%20onion%20rings%20piled%20on%20parchment%20paper%20with%20a%20small%20cup%20of%20barbecue%20sauce%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "POR-03",
+      "categoria": "Porções",
+      "nome": "Frango Crocante",
+      "descricao": "Tiras de peito de frango empanadas, douradas na hora, com mostarda e mel e maionese temperada. Serve duas pessoas.",
+      "preco": 49.9,
+      "destaque": "Sim",
+      "estoque": "Disponível",
+      "termo_busca_foto": "crispy fried chicken tenders",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, golden crispy chicken tenders in a rustic tray with honey mustard and barbecue dips, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-MOL"
+      ],
+      "imagem": {
+        "arquivo": "POR-03.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20golden%20crispy%20chicken%20tenders%20in%20a%20rustic%20tray%20with%20honey%20mustard%20and%20barbecue%20dips%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "POR-04",
+      "categoria": "Porções",
+      "nome": "Calabresa Acebolada",
+      "descricao": "Calabresa artesanal acebolada na chapa, servida com mandioca frita e vinagrete da casa. Serve duas pessoas.",
+      "preco": 44.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "sauteed sausage onions skillet",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, sliced sauteed calabresa sausage with onion rings and parsley on a cast iron skillet, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-MOL"
+      ],
+      "imagem": {
+        "arquivo": "POR-04.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20sliced%20sauteed%20calabresa%20sausage%20with%20onion%20rings%20and%20parsley%20on%20a%20cast%20iron%20skillet%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "PIZ-01",
+      "categoria": "Pizzas",
+      "nome": "Margherita Premium",
+      "descricao": "Molho de tomate italiano, muçarela de búfala, manjericão fresco e fio de azeite. Massa de fermentação lenta, 8 fatias.",
+      "preco": 69.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "margherita pizza buffalo mozzarella",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, wood-fired margherita pizza with buffalo mozzarella, fresh basil leaves and olive oil, top view, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-BOR"
+      ],
+      "imagem": {
+        "arquivo": "PIZ-01.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20wood-fired%20margherita%20pizza%20with%20buffalo%20mozzarella%2C%20fresh%20basil%20leaves%20and%20olive%20oil%2C%20top%20view%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "PIZ-02",
+      "categoria": "Pizzas",
+      "nome": "Calabresa Especial",
+      "descricao": "Calabresa fatiada, cebola roxa, muçarela cremosa e azeitonas pretas sobre molho artesanal. 8 fatias.",
+      "preco": 72.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "pepperoni pizza red onion olives",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, pizza with sliced cured sausage, red onion rings, black olives and melted mozzarella, top view, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-BOR"
+      ],
+      "imagem": {
+        "arquivo": "PIZ-02.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20pizza%20with%20sliced%20cured%20sausage%2C%20red%20onion%20rings%2C%20black%20olives%20and%20melted%20mozzarella%2C%20top%20view%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "PIZ-03",
+      "categoria": "Pizzas",
+      "nome": "Quatro Queijos",
+      "descricao": "Muçarela, provolone, gorgonzola e parmesão gratinados, com toque de orégano. A favorita dos amantes de queijo. 8 fatias.",
+      "preco": 79.9,
+      "destaque": "Sim",
+      "estoque": "Disponível",
+      "termo_busca_foto": "four cheese pizza gorgonzola",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, four cheese pizza with gorgonzola and walnuts, one slice lifted with stretching melted cheese, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-BOR"
+      ],
+      "imagem": {
+        "arquivo": "PIZ-03.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20four%20cheese%20pizza%20with%20gorgonzola%20and%20walnuts%2C%20one%20slice%20lifted%20with%20stretching%20melted%20cheese%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "PIZ-04",
+      "categoria": "Pizzas",
+      "nome": "Frango com Catupiry",
+      "descricao": "Frango desfiado temperado, catupiry cremoso e milho verde, finalizada com orégano. 8 fatias.",
+      "preco": 76.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "chicken catupiry pizza corn",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, pizza with shredded chicken, creamy catupiry swirls, corn and bacon pieces, top view, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-BOR"
+      ],
+      "imagem": {
+        "arquivo": "PIZ-04.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20pizza%20with%20shredded%20chicken%2C%20creamy%20catupiry%20swirls%2C%20corn%20and%20bacon%20pieces%2C%20top%20view%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "ACA-01",
+      "categoria": "Açaí",
+      "nome": "Açaí Tradicional 300 ml",
+      "descricao": "Açaí cremoso e gelado batido na hora, com banana fatiada e granola crocante. O clássico de todo dia.",
+      "preco": 24.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "acai bowl banana granola",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, classic acai bowl topped with banana slices, crunchy granola and a mint leaf, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-CAL",
+        "CMP-ACO"
+      ],
+      "imagem": {
+        "arquivo": "ACA-01.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20classic%20acai%20bowl%20topped%20with%20banana%20slices%2C%20crunchy%20granola%20and%20a%20mint%20leaf%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "ACA-02",
+      "categoria": "Açaí",
+      "nome": "Açaí Premium 500 ml",
+      "descricao": "Açaí encorpado com morango, banana e granola. Monte do seu jeito com cremes e coberturas.",
+      "preco": 32.9,
+      "destaque": "Sim",
+      "estoque": "Disponível",
+      "termo_busca_foto": "premium acai bowl strawberry nutella",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, premium acai bowl with strawberries, banana, hazelnut spread, powdered milk and peanut candy crumbs, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-CAL",
+        "CMP-ACO"
+      ],
+      "imagem": {
+        "arquivo": "ACA-02.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20premium%20acai%20bowl%20with%20strawberries%2C%20banana%2C%20hazelnut%20spread%2C%20powdered%20milk%20and%20peanut%20candy%20crumbs%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "ACA-03",
+      "categoria": "Açaí",
+      "nome": "Açaí Gigante 700 ml",
+      "descricao": "Para quem não abre mão de fartura: açaí cremoso, frutas frescas e granola em porção generosa.",
+      "preco": 42.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "large acai bowl strawberry condensed milk",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, large acai bowl with whipped cream, fresh strawberries, granola, strawberry syrup and condensed milk drizzle, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-CAL",
+        "CMP-ACO"
+      ],
+      "imagem": {
+        "arquivo": "ACA-03.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20large%20acai%20bowl%20with%20whipped%20cream%2C%20fresh%20strawberries%2C%20granola%2C%20strawberry%20syrup%20and%20condensed%20milk%20drizzle%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "ACA-04",
+      "categoria": "Açaí",
+      "nome": "Bowl Fit Proteico",
+      "descricao": "Açaí sem açúcar, banana, morango, pasta de amendoim e sementes de chia. Energia leve para o dia.",
+      "preco": 36.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "protein acai bowl peanut butter",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, protein acai bowl with peanut butter, blueberries, raspberries, banana, chia seeds and granola, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-CAL",
+        "CMP-ACO"
+      ],
+      "imagem": {
+        "arquivo": "ACA-04.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20protein%20acai%20bowl%20with%20peanut%20butter%2C%20blueberries%2C%20raspberries%2C%20banana%2C%20chia%20seeds%20and%20granola%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "BEB-01",
+      "categoria": "Bebidas",
+      "nome": "Refrigerante Lata 350 ml",
+      "descricao": "Escolha o seu favorito, servido bem gelado.",
+      "preco": 7,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "cold soda can glass ice lime",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, sweating cold soda can next to a glass of cola with ice and a lime slice, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-GEL"
+      ],
+      "imagem": {
+        "arquivo": "BEB-01.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20sweating%20cold%20soda%20can%20next%20to%20a%20glass%20of%20cola%20with%20ice%20and%20a%20lime%20slice%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "BEB-02",
+      "categoria": "Bebidas",
+      "nome": "Suco Natural 500 ml",
+      "descricao": "Feito na hora com fruta fresca, sem conservantes. Consulte o sabor do dia.",
+      "preco": 12.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "passion fruit juice glass mint",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, fresh passion fruit juice in a glass with ice, mint sprig and half a passion fruit, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-GEL"
+      ],
+      "imagem": {
+        "arquivo": "BEB-02.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20fresh%20passion%20fruit%20juice%20in%20a%20glass%20with%20ice%2C%20mint%20sprig%20and%20half%20a%20passion%20fruit%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "BEB-03",
+      "categoria": "Bebidas",
+      "nome": "Limonada Suíça 500 ml",
+      "descricao": "Limão batido com leite condensado e gelo. Cremosa, refrescante e viciante.",
+      "preco": 14.9,
+      "destaque": "Sim",
+      "estoque": "Disponível",
+      "termo_busca_foto": "brazilian lemonade condensed milk",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, creamy Brazilian lemonade with condensed milk in a tall glass with ice and lime wedges, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-GEL"
+      ],
+      "imagem": {
+        "arquivo": "BEB-03.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20creamy%20Brazilian%20lemonade%20with%20condensed%20milk%20in%20a%20tall%20glass%20with%20ice%20and%20lime%20wedges%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "BEB-04",
+      "categoria": "Bebidas",
+      "nome": "Cerveja Artesanal 355 ml",
+      "descricao": "Pilsen leve e aromática de cervejaria local, para acompanhar seu hambúrguer. Venda para maiores de 18 anos.",
+      "preco": 18.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "craft beer pilsner glass",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, glass of golden craft pilsner beer with white foam and condensation, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-GEL"
+      ],
+      "imagem": {
+        "arquivo": "BEB-04.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20glass%20of%20golden%20craft%20pilsner%20beer%20with%20white%20foam%20and%20condensation%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "SOB-01",
+      "categoria": "Sobremesas",
+      "nome": "Petit Gâteau",
+      "descricao": "Bolinho de chocolate belga com coração derretido, servido quente com sorvete de creme.",
+      "preco": 28.9,
+      "destaque": "Sim",
+      "estoque": "Disponível",
+      "termo_busca_foto": "petit gateau vanilla ice cream",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, chocolate petit gateau with molten center, vanilla ice cream scoop and chocolate drizzle, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-SOB"
+      ],
+      "imagem": {
+        "arquivo": "SOB-01.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20chocolate%20petit%20gateau%20with%20molten%20center%2C%20vanilla%20ice%20cream%20scoop%20and%20chocolate%20drizzle%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "SOB-02",
+      "categoria": "Sobremesas",
+      "nome": "Brownie com Sorvete",
+      "descricao": "Brownie úmido de chocolate meio amargo com nozes, sorvete de baunilha e calda quente.",
+      "preco": 24.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "brownie ice cream chocolate sauce",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, fudgy chocolate brownie topped with vanilla ice cream, hot chocolate sauce and chocolate shavings, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-SOB"
+      ],
+      "imagem": {
+        "arquivo": "SOB-02.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20fudgy%20chocolate%20brownie%20topped%20with%20vanilla%20ice%20cream%2C%20hot%20chocolate%20sauce%20and%20chocolate%20shavings%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "SOB-03",
+      "categoria": "Sobremesas",
+      "nome": "Cheesecake Frutas Vermelhas",
+      "descricao": "Base crocante de biscoito, creme de cream cheese aveludado e calda artesanal de frutas vermelhas.",
+      "preco": 26.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "cheesecake red berries",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, cheesecake slice with graham crust and red berry sauce topped with strawberries, raspberries and blueberries, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-SOB"
+      ],
+      "imagem": {
+        "arquivo": "SOB-03.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20cheesecake%20slice%20with%20graham%20crust%20and%20red%20berry%20sauce%20topped%20with%20strawberries%2C%20raspberries%20and%20blueberries%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "SOB-04",
+      "categoria": "Sobremesas",
+      "nome": "Pudim de Leite",
+      "descricao": "Pudim cremoso de leite condensado, sem furinhos, com calda de caramelo brilhante.",
+      "preco": 16.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "brazilian milk pudding caramel",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, smooth Brazilian milk flan with glossy caramel sauce on a ceramic plate, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-SOB"
+      ],
+      "imagem": {
+        "arquivo": "SOB-04.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20smooth%20Brazilian%20milk%20flan%20with%20glossy%20caramel%20sauce%20on%20a%20ceramic%20plate%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "COM-01",
+      "categoria": "Combos Premium",
+      "nome": "Combo Casal Burger",
+      "descricao": "2 hambúrgueres Bacon Supremo, 1 porção de batata rústica e 2 bebidas. Perfeito para dois.",
+      "preco": 119.9,
+      "destaque": "Sim",
+      "estoque": "Disponível",
+      "termo_busca_foto": "burger combo fries soda couple",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, two bacon cheeseburgers, rustic potato wedges and two cold sodas on a wooden table, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-BVC"
+      ],
+      "imagem": {
+        "arquivo": "COM-01.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20two%20bacon%20cheeseburgers%2C%20rustic%20potato%20wedges%20and%20two%20cold%20sodas%20on%20a%20wooden%20table%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "COM-02",
+      "categoria": "Combos Premium",
+      "nome": "Combo Família Pizza",
+      "descricao": "1 pizza grande à escolha do sabor Margherita, 1 porção de onion rings e 1 bebida. Serve até 4 pessoas.",
+      "preco": 109.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "family pizza combo onion rings",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, large pizza with onion rings, cold soda cans and glasses with ice on a wooden table, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-BVC"
+      ],
+      "imagem": {
+        "arquivo": "COM-02.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20large%20pizza%20with%20onion%20rings%2C%20cold%20soda%20cans%20and%20glasses%20with%20ice%20on%20a%20wooden%20table%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "COM-03",
+      "categoria": "Combos Premium",
+      "nome": "Combo Smash Duplo",
+      "descricao": "1 Smash Brasília Clássico, batata rústica e 1 bebida. Praticidade com sabor.",
+      "preco": 64.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "burger fries soda combo",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, single smash burger with rustic potato wedges, sauce cup and a cold soda can, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-BVC"
+      ],
+      "imagem": {
+        "arquivo": "COM-03.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20single%20smash%20burger%20with%20rustic%20potato%20wedges%2C%20sauce%20cup%20and%20a%20cold%20soda%20can%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    },
+    {
+      "id": "COM-04",
+      "categoria": "Combos Premium",
+      "nome": "Combo Açaí Duo",
+      "descricao": "2 açaís premium de 500 ml com acompanhamentos, para dividir o momento.",
+      "preco": 49.9,
+      "destaque": "Não",
+      "estoque": "Disponível",
+      "termo_busca_foto": "acai duo takeaway cups",
+      "prompt_imagem": "Professional advertising food photography, 1:1 square, two takeaway kraft cups of acai with strawberries, banana, granola and condensed milk drizzle, soft natural studio light, shallow depth of field, clean neutral background, appetizing, high detail, no text, no logo",
+      "grupos_complementos": [
+        "CMP-BVC"
+      ],
+      "imagem": {
+        "arquivo": "COM-04.jpg",
+        "url": "https://image.pollinations.ai/prompt/Professional%20advertising%20food%20photography%2C%201%3A1%20square%2C%20two%20takeaway%20kraft%20cups%20of%20acai%20with%20strawberries%2C%20banana%2C%20granola%20and%20condensed%20milk%20drizzle%2C%20soft%20natural%20studio%20light%2C%20shallow%20depth%20of%20field%2C%20clean%20neutral%20background%2C%20appetizing%2C%20high%20detail%2C%20no%20text%2C%20no%20logo?width=1024&height=1024&nologo=true"
+      }
+    }
+  ]
+}
